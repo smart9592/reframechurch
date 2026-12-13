@@ -130,8 +130,11 @@
       <div class="section-title">예배의 자리로 나아갑니다</div>
     </div>
     <div class="order-item">
-      <div class="item-left"><div class="item-name">예배의 부름</div></div>
-      <div class="item-right"><div class="item-who">다같이</div></div>
+      <div class="item-left">
+        <div class="item-name">예배의 부름</div>
+        <div class="item-detail"><button class="verse-btn" onclick="openPopup('verse','누가복음 1:46-55',true)">누가복음 1:46-55</button></div>
+      </div>
+      <div class="item-right"><div class="item-who">인도자</div></div>
     </div>
     <div class="order-item">
       <div class="item-left">
@@ -358,6 +361,8 @@ const LEGEND = `<div class="popup-legend"><span><span class="icon-t">†</span> 
 const LECT_LEGEND = `<div class="popup-legend"><span><span class="icon-t">†</span> 봉독자</span><span><span class="icon-c">✦</span> 다같이</span></div><hr class="popup-divider">`;
 
 const data = {
+  '누가복음 1:46-55': `46. 그리하여 마리아가 말하였다. "내 영혼이 주님을 찬양하며\n47. 내 마음이 내 구주 하나님을 좋아함은,\n48. 그가 이 여종의 비천함을 보살펴 주셨기 때문입니다. 이제부터는 모든 세대가 나를 행복하다 할 것입니다.\n49. 힘센 분이 나에게 큰 일을 하셨기 때문입니다. 그의 이름은 거룩하고,\n50. 그의 자비하심은, 그를 두려워하는 사람들에게 대대로 있을 것입니다.\n51. 그는 그 팔로 권능을 행하시고 마음이 교만한 사람들을 흩으셨으니,\n52. 제왕들을 왕좌에서 끌어내리시고 비천한 사람을 높이셨습니다.\n53. 주린 사람들을 좋은 것으로 배부르게 하시고, 부한 사람들을 빈손으로 떠나보내셨습니다.\n54. 그는 자비를 기억하셔서, 자기의 종 이스라엘을 도우셨습니다.\n55. 우리 조상들에게 말씀하신 대로, 그 자비는 아브라함과 그 자손에게 영원토록 있을 것입니다."`,
+
   '날 채워주소서': `날 채워 주소서
 날 만져 주소서
 날 일으키소서
